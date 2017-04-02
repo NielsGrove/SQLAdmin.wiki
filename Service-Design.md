@@ -14,7 +14,7 @@ The SQLAdmin Inventory data can be accessed  through the Graphical User Interfac
 There have been some talks about a thin and more general user interface called SQLDisplay. This is still just a discussion subject.
 
 # Collector
-The [[SQLAdmin Collector]] is central to collecting SQL Server information to the SQLAdmin Repository. At least in the given domain. The idea is that there is one central Collector in the organisation, that collect from both nodes in the same domain and from SQLAdmin Collectors in other domains.
+The [[SQLAdmin Collector]] is central to collecting SQL Server information to the SQLAdmin Inventory. At least in the given domain. The idea is that there is one central Collector in the organisation, that collect from both nodes in the same domain and from SQLAdmin Collectors in other domains.
 
 # Agent
 The SQLAdmin Agent collects SQL Server information on the local node. If there are several SQL Server installations on the same node, they are handled by the one and the same SQLAdmin Agent.
