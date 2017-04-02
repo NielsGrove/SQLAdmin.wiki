@@ -6,4 +6,5 @@ The documentation of this project is in four major documents. The documentation 
 2. Service Design
 3. Service Transition
 4. Service Operation
+
 The Continual Service Improvement (CSI) is placed in the Server Operation section.
