@@ -28,3 +28,91 @@ For now SQLAnchor is implemented by HTA (see below). The next major rewrite will
 A quick and simple solution, that works fine.
 
 MSDN Library: [HTML Applications](http://msdn.microsoft.com/en-us/library/ms536471.aspx)
+
+### Windows Forms using PowerShell
+| Pro | Contra |
+|---|---|
+| Single file application. | Windows Forms is being replaced by WPF. |
+| Recommended by Don Jones in compare to WPF using PowerShell. | - |
+
+### Office
+| Pro | Contra |
+|---|---|
+| Excel has a nice analysis and a well-documented API (vba). | Requires additional local installation with license. |
+| Access has a nice and well documented GUI and data functionality. | - |
+| PowerPoint has a wide variety of graphical elements and functionality. | - |
+
+This solution is ruled out due to the required additional installation at the client.
+
+Might be a useful alternative due to the given functionality.
+
+### Web Application
+| Pro | Contra |
+|---|---|
+| Central application ensures that every user runs on the same version. | Requires an application server. |
+| Requires a running network. | - |
+
+This solution is ruled out as it requires more than a basic Windows workstation.
+
+### Single Page Application (SPA)
+This solution has been tried with ADODB connection to [[SQLAdmin Inventory]], but the security settings on the computer prevents access to data. The error message is
+
+SCRIPT3716: Safety settings on this computer prohibit accessing a data source on another domain.
+
+With domain is meant physical resource domain - not Active Directory domain.
+If a SPA is to be created it requires web data sources like JSON. This again requires a web server and rules out the SPA solution as it requires more that a Windows client.
+
+The patterns and practices from SPA are used as inspiration to HTA (see above). 
+
+### Windows Forms using C++
+| Pro | Contra |
+|---|---|
+| Very fast. | Harder to maintain. |
+
+This solution is ruled out as it requires more than a basic Windows workstation.
+
+### DirectX using C++
+| Pro | Contra |
+|---|---|
+| Very fast. | Hard to maintain. |
+| Gamification of user interface. | Requires more than a basic Windows client. |
+
+This is a very interesting solution. But it requires a completely different set of skills to develop and maintain.
+
+I consider this as the Platinum (Rolls-Royce) solution...
+
+### Windows Presentation Foundation (WPF) using PowerShell
+| Pro | Contra |
+|---|---|
+| Forms can be crafted in Visual Studio GUI | In general hard to maintain in PowerShell compared to WinForms. |
+
+I got some nice forms in Sandbox, but it took a lot of code. This is then ruled out on maintainability.
+
+### Windows Presentation Foundation (WPF) using C#
+| Pro | Contra |
+|---|---|
+| Single file application. | - |
+| Visual Studio all over. | - |
+
+I do not have a lot of experience with Visual Studio, so this will be stalled by my lack of skills.
+
+### Windows Scripting Host (WSH)
+| Pro | Contra |
+|---|---|
+| Known platform | Obsolete platform. |
+
+### SQL Server Reporting Services (SSRS)
+| Pro | Contra |
+|---|---|
+| Central application ensures that every user runs on the same version. | Requires an application server. |
+| - | Slow |
+
+This solution is ruled out as it is slow - and requires more than a Windows client.
+
+### SharePoint
+| Pro | Contra |
+|---|---|
+| Central application ensures that every user runs on the same version. | Requires an application server. |
+| - | Slow |
+
+This solution is ruled out as it is slow - and requires more than a Windows client.
