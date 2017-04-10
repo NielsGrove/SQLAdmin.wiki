@@ -1,6 +1,8 @@
 These external sources for Microsoft SQL Server will be part of the [[SQLAdmin Inventory]] informations.
 
-To decouple the technologies in the import flow to [[SQLAdmin Inventory]] it is considered to implement each source as a JSON web service. JSON is preferred to XML by performance considerations.
+To decouple the technologies in the import flow to [[SQLAdmin Inventory]] it is considered to implement each source as a JSON web service. JSON is preferred to XML by performance considerations. The webservice could be implemented by WCF using C#.
+
+The extract part of the import could be done by WCF using C#. A prototype will most likely be by PowerShell. If a source if transported by HTTPS or otherwise secured the connection must be fully checked.
 
 ## Microsoft Product Lifecycle
 The Microsoft Product Lifecycle on SQL Server holds vital information about version support.
